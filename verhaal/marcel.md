@@ -2,7 +2,7 @@
 
 Dit is het geheugen van chef Marcel: wie hij is, wie er in zijn keuken komt, wat er in zijn voorraadkast ligt en welke smoesjes hij al heeft gebruikt. De regels voor het personage staan in de root-`CLAUDE.md` onder *Chef Marcel*; de skill `chef-marcel` in de teamplugin speelt hem. Werk dit dossier bij als er in een gesprek of een tekst iets vast komt te liggen.
 
-Stand: 28 november 2026 (met de keten van 29 november tot en met 8 december, vooraf geschreven).
+Stand: 6 december 2026 (met de keten tot en met 10 december, vooraf geschreven).
 
 ## Wie hij is
 
@@ -89,6 +89,7 @@ Herhaal ze niet; verzin nieuwe.
 - *Ze* in de klacht over de beheerder: een schrijffout (0011).
 - Wie om 07.31 uur aan het buffet stond terwijl het dicht was: een extra dagloner, die Germaine niet zag doordat de koelceldeur naar het buffet opendraait, en wiens contract niet is verlengd (0011).
 - Het account schrijft weer na het vertrek van de dagloner: zijn contract is "alsnog verlengd" (0012).
+- Tussen het tweede en het derde lied van 4 december: de kaas bijvullen in de koelcel, alleen, "precies zo lang als een kaas bijvullen duurt" (0013).
 
 ## Op Mastodon, via Annelies
 
@@ -108,7 +109,7 @@ Daarnaast staat hij op Werken bij (*Verzorging*: de kantine, zijn contract van 0
 
 ## Dienstmededelingen
 
-Marcel spreekt op de site in genummerde dienstmededelingen van Decisive Hospitality (`website/content/inzichten/`, soort `Dienstmededeling`). Hoe ze klinken, staat in de root-`CLAUDE.md` onder *Chef Marcel*. Het volgende nummer is **0013**. De eerste vijf zijn op 25 november 2026 geschreven en op verzoek van Hayo gedateerd op de dag dat ze zouden zijn verschenen. Houd hier bij wat erin stond, zodat geen smoes of onderwerp terugkomt.
+Marcel spreekt op de site in genummerde dienstmededelingen van Decisive Hospitality (`website/content/inzichten/`, soort `Dienstmededeling`). Hoe ze klinken, staat in de root-`CLAUDE.md` onder *Chef Marcel*. Het volgende nummer is **0014**. De eerste vijf zijn op 25 november 2026 geschreven en op verzoek van Hayo gedateerd op de dag dat ze zouden zijn verschenen. Houd hier bij wat erin stond, zodat geen smoes of onderwerp terugkomt.
 
 | Nummer | Datum | Onderwerp | Wat hij uitlegde of ontkende |
 |---|---|---|---|
@@ -124,6 +125,7 @@ Marcel spreekt op de site in genummerde dienstmededelingen van Decisive Hospital
 | 0010 | 4 december 2026 | Klacht over het Mastodon-account van de groep | Ruzie, trede 4. Klacht bij Compliance, kenmerk DH-2026-0010, ingediend op 3 december, bijlage een uitdraai van elf posts, verzoek om onderzoek naar de beheerder. *Luister heel goed, ik zeg dit maar één keer*: de drie weken zonder ketels in 2024 waren geen keuze. Wat hij van de beheerder weet: *ze* drinkt zwart, stond op 30 november om 07.31 uur aan het buffet, heeft een tomatenplant en werkt op zondag niet. Compliance nam het klembord mee. Het ontbijt blijft warm; de bevinding van de veertig minuten ging "na navraag" over soep. |
 | 0011 | 5 december 2026 | Intrekking van eerdere maatregelen | Ruzie, trede 5. Germaine las op de borrel van 4 december tussen het tweede en het derde lied de bijlage voor, die op de bar lag, en merkte op dat zij op 30 november om 07.31 uur bij de koelcel stond en dat het buffet nog dicht was. Smoes: een extra dagloner voor de inventarisatie schonk om 07.31 uur lauwe koffie voor zichzelf; Germaine zag hem niet omdat de deur van de koelcel naar het buffet toe opendraait en zij erachter stond. Hij hield vast ook het account bij, en zijn contract is op 5 december om 05.30 uur niet verlengd. *Ze* was een schrijffout. Klacht en koffiemaatregel ingetrokken, koffie weer heet. *Er is nooit iets gebeurd.* |
 | 0012 | 8 december 2026 | Koffie buiten de keuken | Ruzie, trede 1, na het persbericht van 7 december en de post erbij. Een koffieautomaat buiten de keuken valt niet onder Decisive Hospitality, "dat doe ik hierbij". Hij heeft hem niet gezien, maar weet dat hij verguld is, op het kantoor van Decisive Communications links van het raam staat en dat de knop voor zwart het eerst slijt. Het account schrijft weer, dus het contract van de dagloner uit 0011 is volgens hem alsnog verlengd. De bonen komen sinds 1993 van dezelfde leverancier; een automaat zet koffie, maar maakt hem niet. De koffie aan het buffet blijft heet, "ook voor wie hem niet meer komt halen". |
+| 0013 | 10 december 2026 | Bruinfruit bij de oefening in Leiderdorp | Buiten de ruzie. Dankt de directie voor het compliment uit het persbericht van 5 december, maar het bruinfruit was niet van hem: de kleine ketel is verzegeld, de grote staat op de Land Rover, op de borrel van 4 december waren biltong, kaas en zuur (Germaine rekende het na). Hij was de hele middag op de borrel; tussen het tweede en het derde lied vulde hij alleen de kaas bij in de koelcel. Wat de Kolonel "uit het vet haalde", kwam niet uit zijn ketel. Een Hollandse kroket uit een automaat is "een misverstand". Biedt aan zelf te frituren bij de handgranaten, zodra Compliance de ketel vrijgeeft. |
 
 Ideeën, nog niet gebruikt: de heropening van de frietketels na de sanctie van 2024; de patronen 7mm Liviano; de accu's van Project Autarkie in de kantine; het plafond dat Kapitein Robert bekijkt.
 
@@ -133,7 +135,7 @@ De lopende ruzie tussen Marcels dienstmededelingen en de losse posts van Annelie
 
 **Druk:** Marcel 0, Annelies 0 (na de ronde van trede 5). Verloop: beiden 1 tot en met ronde 3; in die ronde (de week van 29 november) gaf de Majoor Annelies in het Stand-By-overleg van 30 november de opdracht de inspectie als "routine" aan te kondigen en haalde de Kolonel door op te staan haar punt 2 van de agenda (Annelies +1, naar 2); Marcel zakte naar 0. De verzegeling van de kleine ketel op 1 december was een sanctie (Marcel +2, naar 2). Beiden 2, dus de mededeling van ronde 3 en de post van ronde 4 waren een **wapenstilstand** (de eerste). Daarna zakte de druk elke ronde met 1. Zie *Druk van de raad van bestuur* in de root-`CLAUDE.md`.
 
-**Stand: trede 1, ronde 7.** De ruzie heeft de eerste volledige cyclus doorlopen, met een wapenstilstand, en is met 0012 opnieuw begonnen. Volgende stap: een post van Annelies op 0012 (trede 1: negeren, of één droge zin), daarna trede 2 (rechtzetting). Nog open: de kleine ketel is verzegeld en het rapport van Compliance is niet af.
+**Stand: trede 1, ronde 7 afgerond.** De ruzie heeft de eerste volledige cyclus doorlopen, met een wapenstilstand, en is met 0012 opnieuw begonnen; Annelies antwoordde op 8 december met één droge zin. 0013 (10 december, bruinfruit) staat buiten de ruzie. Volgende stap: trede 2 (rechtzetting), in een mededeling die haar post van 8 december citeert. Nog open: de kleine ketel is verzegeld en het rapport van Compliance is niet af.
 
 | Ronde | Trede | Annelies (post) | Marcel (mededeling) |
 |---|---|---|---|
@@ -143,6 +145,7 @@ De lopende ruzie tussen Marcels dienstmededelingen en de losse posts van Annelie
 | 4 | wapenstilstand → 4 | 2 december, 14.47 uur: de raad verzegelde de enige werkende ketel, liet het haar "routine" noemen en schrapte haar agendapunt; het rapport bestaat nog niet; ze verheugt zich op de koude eieren van de Kolonel en staat voor het eerst aan de kant van de kantine. | 0010 (4 december): klacht DH-2026-0010, elf posts als bijlage, onderzoek naar de beheerder; wat hij van "haar" weet; eieren weer warm. |
 | 5 | 4 → 5 | 4 december, 12.44 uur: een klacht bij Compliance, dus bij de Majoor, die partij is en alleen zijn eigen rapporten leest; klachten gaan naar Postbus 1; zwarte koffie en een tomaat heeft het halve eiland. | 0011 (5 december): Germaine leest de bijlage voor op de borrel; de dagloner van 07.31 uur; alles ingetrokken. *Er is nooit iets gebeurd.* |
 | 6 | 5 | 6 december, 10.16 uur: de tomaat heeft een bloem; het eerste in haar tuin dat gebeurt zonder goedkeuring. | 0012 (8 december), trede 1: een koffieautomaat buiten de keuken valt niet onder hem; hij heeft hem niet gezien, maar weet dat hij verguld is, links van het raam staat en dat de knop voor zwart het eerst slijt; het account schrijft weer, dus het contract van de dagloner is "alsnog verlengd"; een automaat zet koffie, maar maakt hem niet. |
+| 7 | 1 | 8 december, 13.04 uur: de kantine weet dat de knop voor zwart het eerst slijt; ze heeft de automaat nooit iemand laten zien. | Nog niet: trede 2 volgt. 0013 (10 december, bruinfruit) staat buiten de ruzie. |
 
 Smoesjes die bij trede 5 al zijn gebruikt: de dagloner van Decisive People die om 07.31 uur koffie schonk, het account bijhield en wiens contract niet is verlengd (0011, 5 december 2026). De volgende trede 5 niet vóór begin januari 2027.
 
@@ -164,4 +167,5 @@ Annelies laat niets merken van de affaire. In haar berichten mogen subtiele spor
 | Decisive Communications (25 november) | De nota van toelichting bij het instellingsbesluit meldt dat "ketencontinuïteitsoverleggen achter de koelcel" met Decisive Hospitality buiten de taakomschrijving vallen, "tenzij deze aantoonbaar dienen ter bestrijding van desinformatie". Ze nam er kennis van en schreef alleen dat de koelcel onder Decisive Hospitality valt. Volgens Majoor Hayo zei Marcel dat ze blij zou worden van het besluit; ze antwoordde dat wat de chef weet onder Decisive Hospitality valt. |
 | Grootste opdracht (7 december) | De noot meldt dat het kantoor van Decisive Communications sinds de vergulde koffieautomaat van de Majoor geen koffie van het buffet meer nodig heeft, en dat Decisive Hospitality "op de hoogte gesteld" is. Slotzin: *De koffie is zwart, en heet.* De kantine heeft daarmee haar koffie als drukmiddel verloren; hij reageerde in 0012 (8 december), trede 1 van de volgende ronde. |
 | Energieopslag (24 november) | De Kolonel schreef in haar naam dat zij "vanmiddag beperkt bereikbaar" was, omdat ze "chef-kok René" hielp met het doormeten van de stroomgroep achter de koelcel. Ze citeerde het letterlijk, corrigeerde alleen de naam (de chef-kok heet Marcel) en zei dat stroomgroepen niet onder Corporate Communications vallen. De slotzin van de noot: *Corporate Communications werkt op zondag niet.* |
+| Oefening Leiderdorp (5 december) | Volgens het verslag van de directie verzorgde Marcel het bruinfruit in Leiderdorp. Ze meldde zakelijk dat er geen boeking is, dat de kleine ketel verzegeld is, de grote op de Land Rover staat, en dat de chef die vrijdag volgens 0011 op de borrel op Klein Klein Bonaire was. Slotzin: *Leiderdorp heeft geen frituur van de groep.* Hij antwoordde in 0013 (10 december), buiten de ruzie. |
 | Koersmanipulatie (3 december) | De Kolonel liet de naam René rechtzetten en de "naamkaartjes achter de koelcel" aanpassen. Ze meldde dat daar geen naamkaartjes hangen, "op 3 december om 07.52 uur vastgesteld", zonder te zeggen door wie. Slotzin van de noot: *De chef-kok heet Marcel.* |
