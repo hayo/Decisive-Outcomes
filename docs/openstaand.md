@@ -42,6 +42,7 @@ Wat nog moet gebeuren voordat en nadat de site live gaat. Vink af wat klaar is e
 - [x] Tactische beelden (`DIEN-01`, `HOME-02`, `TACT-01` t/m `03`) en de vier portretten van de raad van bestuur gemaakt en geplaatst.
 - [x] Beelden voor de dertien inzichten (`NEWS-01` t/m `13`), met `og:image`. Een nieuw inzicht krijgt voortaan meteen een eigen beeld.
 - [x] Beelden `NEWS-14` t/m `17` voor de vier nieuwe persberichten (11 november 2026). Bij `NEWS-14` is een verminkt merkembleem weggeretoucheerd.
+- [x] Beeld `NEWS-21` voor het persbericht over de begroting van Bonaire (11 december 2026), gemaakt met `gemini-nano-banana-2.1` in 2K met HOME-01 als referentie.
 - [ ] De nieuwe financiële informatie op Investor relations nalezen (15 november 2026): wisselkoers, meerjarenoverzicht, divisies, balans. De bedragen zijn verzonnen; controleer of ze bij het verhaal passen.
 - [ ] Begin januari 2027: de boekingen uit de persberichten van 2026 verwerken in het meerjarenoverzicht, de divisiecijfers en een jaarverslag 2026 op Investor relations. *Lopend boekjaar* toont dan 2027.
 - [ ] De HTML van alle pagina's door de W3C-validator halen. Op 11 november is alleen een eigen structuurcontrole gedaan.

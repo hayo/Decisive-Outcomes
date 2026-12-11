@@ -601,6 +601,20 @@
         "referentie": "HOME-01",
         "instellingen": "aspectRatio 16:9, imageSize 4K"
       }
+    },
+    {
+      "id": "NEWS-21",
+      "type": "ai",
+      "alt": "Een rij oude, zware loodaccu's op een houten pallet in een kale betonnen schuur, in het licht van een enkel raam, met een stalen vat ernaast.",
+      "gebruik": "newsroom/2026-12-11-begroting-bonaire.md",
+      "uitsnede": "mobiel: 4:5 rond het focuspunt (x 0,78)",
+      "bron": {
+        "model": "gemini-nano-banana-2.1",
+        "datum": "2026-12-11",
+        "prompt": "Cinematic corporate photography for a private security company annual report. Shot on 35mm film, subtle grain, slightly desaturated colors with warm golden highlights and deep near-black shadows, occasional muted crimson accent. Low, warm side light or single-source interior light, strong contrast, calm and serious mood. Generous negative space for text overlay. No text, no logos, no watermarks, no flags. Documentary-style photograph, same color grading as the rest of the series. A row of old, heavy lead-acid batteries on a wooden pallet in a bare concrete shed, each the size of a small suitcase, dull grey casings with faint white salt crusts on the terminals. A single window high in the wall throws one narrow shaft of low morning light across the pallet, a plain steel drum stands beside it, and the rest of the shed lies in deep shadow. Calm and orderly, no people. Everything is unbadged: no lettering, no readable text, no numbers, no brand names, no insignia, no flags. Main subject in the right half of the frame, the left half calmer and darker for text overlay. Aspect ratio 16:9. Match the color grading, light and grain of the reference image.",
+        "referentie": "HOME-01",
+        "instellingen": "aspectRatio 16:9, imageSize 2K"
+      }
     }
   ]
 }
