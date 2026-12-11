@@ -81,11 +81,11 @@ Bouw hierop voort, herhaal ze niet.
 
 ## Plannetjes en ondermijning
 
-Sinds 11 december 2026 gaat ze verder als ze boos is, volgens haar stemming (zie *Als ze boos is* in de root-`CLAUDE.md`): creatieve krachttermen, plannetjes, een smeercampagne, ondermijnen. Alleen in de noot en op Mastodon; het bericht zelf blijft juist. Houd hier elk plan bij, zodat het terug kan komen: als gelukt, mislukt of door de directie als eigen idee gepresenteerd.
+Sinds 11 december 2026 gaat ze verder als ze boos is, volgens haar stemming (zie *Als ze boos is* in de root-`CLAUDE.md`): creatieve krachttermen, plannetjes, een smeercampagne, ondermijnen. Alleen in de noot en op Mastodon; het bericht zelf blijft juist. Houd hier elk plan bij, ook wat Marcel er in een dienstmededeling van zei of deed (zie *Als Annelies plannetjes smeedt* in de root-`CLAUDE.md`), zodat het terug kan komen: als gelukt, mislukt of door de directie als eigen idee gepresenteerd.
 
-| Plan | Kenmerk | Stemming bij start | Stand |
-|---|---|---|---|
-| *Nog geen plan gesmeed.* | | | |
+| Plan | Kenmerk | Stemming bij start | Stand | Marcel (dienstmededeling) |
+|---|---|---|---|---|
+| *Nog geen plan gesmeed.* | | | | |
 
 Ideeën, nog niet gebruikt (kies er hooguit één per bericht, en pas het aan wat het bericht nodig heeft):
 

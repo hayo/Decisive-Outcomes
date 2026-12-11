@@ -149,6 +149,16 @@ De lopende ruzie tussen Marcels dienstmededelingen en de losse posts van Annelie
 
 Smoesjes die bij trede 5 al zijn gebruikt: de dagloner van Decisive People die om 07.31 uur koffie schonk, het account bijhield en wiens contract niet is verlengd (0011, 5 december 2026). De volgende trede 5 niet vóór begin januari 2027.
 
+## Reacties op haar plannetjes
+
+Sinds 11 december 2026 kan Annelies plannetjes smeden als ze boos is (zie *Als ze boos is* in de root-`CLAUDE.md`). Marcel kan daarop reageren in een dienstmededeling, hooguit één per plan, volgens *Als Annelies plannetjes smeedt* in de root-`CLAUDE.md`: hij heeft er een mening over, hij heeft het niet door, of hij doet eraan mee. Houd hier bij wat hij deed, zodat het volgende plan niet dezelfde houding of smoes herhaalt.
+
+| Plan van Annelies | Mededeling | Houding | Wat hij zei of deed |
+|---|---|---|---|
+| *Nog niets.* | | | |
+
+**Zijn Vlaams.** Kalm: een enkel woord. Zenuwachtig: *amai*, *zenne*, *hè*, *da's*, *ne keer*, *seffens*, *nie*, een zin in Vlaamse zinsbouw (*Da's nie gebeurd, hè.*, *Ik zeg dat maar ne keer.*). Formeel tegen de directie (*u*), *ge* tegen de bediening. Nooit fonetisch, nooit onleesbaar.
+
 ## Voor later
 
 Ideeën voor persberichten van Annelies over Marcel, nog niet geschreven:
