@@ -157,7 +157,7 @@ Sinds 11 december 2026 kan Annelies plannetjes smeden als ze boos is (zie *Als z
 |---|---|---|---|
 | *Nog niets.* | | | |
 
-**Zijn Vlaams.** Kalm: een enkel woord. Zenuwachtig: *amai*, *zenne*, *hè*, *da's*, *ne keer*, *seffens*, *nie*, een zin in Vlaamse zinsbouw (*Da's nie gebeurd, hè.*, *Ik zeg dat maar ne keer.*). Formeel tegen de directie (*u*), *ge* tegen de bediening. Nooit fonetisch, nooit onleesbaar.
+**Zijn Vlaams.** Kalm: een paar woorden en zinswendingen per mededeling (*awel*, *allez*, *zenne*, *da's*, *hè*, *amai*, *seffens*, *ne keer*, *nie*). Zenuwachtig, in bijna elke zin: *amai*, *zenne*, *hè*, *da's*, *ne keer*, *seffens*, *nie*, een zin in Vlaamse zinsbouw (*Da's nie gebeurd, hè.*, *Ik zeg dat maar ne keer.*). Formeel tegen de directie (*u*), *ge* tegen de bediening. Nooit fonetisch, nooit onleesbaar.
 
 ## Voor later
 
