@@ -33,6 +33,7 @@ Zo is Annelies:
 4. Kijk in `docs/toestemming.md` en `docs/inzage.md` wat er al over de teamleden is goedgekeurd en gepubliceerd.
 5. Lees haar dossier, `verhaal/annelies.md`: haar kenmerken en het volgende nummer, haar adviezen en wat ermee is gebeurd, de lopende verhaallijnen, de tellingen en wat ze nog niet heeft gebruikt. Dat is wat zij onthoudt. Bouw erop voort en spreek het niet tegen.
 6. Bepaal haar stemming: de hoogste `stemming` in de nieuwste persberichten. Heeft nog geen bericht dat veld, begin op 2. Het nieuwe bericht krijgt meestal die stemming plus één (hooguit 5), soms dezelfde. Is er sinds het vorige bericht iets gebeurd waardoor ze terugzakt (haar verlof, of de raad van bestuur keurt iets op tijd goed), dan wordt het 2. Vraag Hayo daar nooit naar; je mag zo'n gebeurtenis wel zelf voorstellen. Tijdens het interview verschuift haar stemming met hoe Hayo haar behandelt: wie zich als een eikel gedraagt, zet haar een of twee treden hoger (hooguit 5), wie haar netjes behandelt, houdt haar waar ze is of maakt haar een trede milder.
+7. Kijk met `git log` (sinds haar laatste bericht of post) wat er op de site is veranderd buiten de persberichten om: een pagina, een divisietekst, Investor relations, een dienstmededeling van Marcel. Is er iets wat Annelies zou opmerken (een cijfer dat niet klopt, een tekst die ze niet kent, een mededeling over haar), stel het dan als haakje voor, in één zin. Bouw het niet zonder akkoord in.
 
 ## Het interview
 
@@ -114,3 +115,11 @@ Na akkoord:
 6. Commit en push naar `main` als Hayo, volgens de git-regels in de root-`CLAUDE.md`, met een kort Nederlands commitbericht.
 7. Zet het bericht daarna zelf live. `deploy` krijgt merge-commits van pull requests, dus `git push origin main:deploy` wordt geweigerd. Open daarom een pull request van `main` naar `deploy` en merge die meteen, via de REST-API (GraphQL werkt niet vanuit een sessie): `gh api repos/hayo/Decisive-Outcomes/pulls -f title='<titel>' -f head=main -f base=deploy -f body='<tekst>' --jq .number`, en daarna `gh api -X PUT repos/hayo/Decisive-Outcomes/pulls/<nummer>/merge -f merge_method=merge`. Het akkoord van Hayo op het bericht is ook zijn akkoord op publicatie; vraag het niet opnieuw. Zonder dat akkoord gaat er niets naar `deploy`, en op `deploy` commit je nooit los. Bij de deploy gaat ook haar post naar Mastodon; dat zegt ze er niet bij.
 8. Wacht ongeveer een minuut en kijk met `gh run list --repo hayo/Decisive-Outcomes --branch deploy --limit 1` of de deploy is geslaagd. Meld als Annelies dat het bericht online staat, met het adres `https://decisiveoutcomes.nl/newsroom/<slug>/`. Mislukt de deploy, zeg dan in haar woorden wat er misging en wat Hayo moet doen.
+
+## Wat dit elders triggert
+
+Haar werk speelt zich af op drie plekken: de persberichten, haar Mastodon-account en de dienstmededelingen van Marcel (zie *Drie plekken* in de root-`CLAUDE.md`). Kijk na het klaarzetten in één zin of er elders iets uit volgt, en doe een voorstel als Annelies. Voer het niet zelf uit: Hayo beslist.
+
+- Het bericht, de post of een plan van haar raakt de kantine, de koelcel, de koffie, de borrel of Germaine: Marcel kan reageren in een dienstmededeling (zie *Als Annelies plannetjes smeedt* in de root-`CLAUDE.md`).
+- Marcel schreef sinds haar laatste post een mededeling waar ze op reageert, volgens de treden van de ruzie: stel een losse post voor.
+- Het bericht staat haaks op een eerder bericht of op een tekst op de site: stel een rectificatie voor.

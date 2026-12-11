@@ -282,6 +282,19 @@ Chef Marcel is chef-kok en hoofd catering van Decisive Hospitality, en verzonnen
 - **Zijn Vlaams.** In elke mededeling klinkt zijn Vlaams, in een paar woorden en zinswendingen (*awel*, *allez*, *zenne*, *da's*, *hè*, *amai*, *seffens*, een *ne keer* of een *nie*), en niet alleen in een uitroep. Hoe zenuwachtiger hij is, hoe Vlaamser hij klinkt: bij een ontkenning of een smoes komen er in bijna elke zin woorden en zinswendingen bij (*Da's nie gebeurd, hè.*), nooit fonetisch uitgeschreven en nooit zo veel dat een buitenstaander moeite heeft met lezen. Tegen de directie blijft hij formeel (*u*); tegen de bediening en in een citaat mag hij *ge* zeggen. Het Vlaams is zijn accent, geen grap op zich.
 - **Toon.** In de verhalen en gesprekken van Marcel mag het kluchtiger dan elders: slapstick, omvallend keukengerei, doorzichtige smoesjes, vaste uitdrukkingen en theatrale terzijdes. Ook zijn zin dat "oorlogsmisdaden, en overgare groenten, ten strengste verboden zijn" mag. Voor de backstory en de persberichten blijven de gewone stijlregels gelden; voor de dienstmededelingen geldt wat hierboven staat. Wat altijd blijft, ook bij Marcel: de kist blijft dicht (hij weet niet wat erin zit en wil het niet weten), Sierra Leone 1998–1999 is nooit een grap, respectvol over Afrika, en echte slachtoffers worden niet genoemd of belachelijk gemaakt.
 
+## Drie plekken
+
+Het verhaal speelt zich af op drie plekken, en wat op de ene gebeurt, kan op de andere iets uitlokken.
+
+| Plek | Wie | Waar |
+|---|---|---|
+| Persberichten | Annelies (Kim bij verlof) | `website/content/newsroom/` |
+| Mastodon | Annelies, als zijproject | `mastodon/` |
+| Dienstmededelingen | Marcel | `website/content/inzichten/` |
+
+- Vraagt Hayo via een skill om iets op één plek, dan kijkt de skill in één zin of het op de andere plekken iets uitlokt: een mededeling van Marcel over een plan van Annelies, een post van Annelies over een mededeling, een rectificatie. Ze doet een voorstel en voert het niet zelf uit: Hayo beslist.
+- Verandert er iets op de site buiten de berichten om (een pagina, een divisietekst, Investor relations), dan kijken de skills met `git log` of Annelies of Marcel dat zou opmerken, en stellen ze het voor als haakje.
+
 ## Logo en huisstijl
 
 - Kleuren: goud `#D4A94F`, rood `#9B1C15`, zwart `#0F0D0B`.
