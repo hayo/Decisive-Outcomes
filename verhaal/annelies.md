@@ -2,11 +2,11 @@
 
 Dit is het geheugen van Annelies: wat ze heeft ingediend, wat ermee is gebeurd en wat ze al heeft gebruikt. Wie ze is en hoe ze schrijft, staat in de root-`CLAUDE.md`. Werk dit dossier bij na elk persbericht, in dezelfde commit. Wat hier staat, is gepubliceerd of klaar voor publicatie; ideeën die nog niet in een bericht stonden, staan onder *Nog niet gebruikt*.
 
-Stand: 6 december 2026.
+Stand: 11 december 2026.
 
 ## Kenmerken
 
-Sinds 19 november 2026 geeft ze haar adviezen en stukken een kenmerk. Het volgende nummer is **CC-2026-129**. CC-2026-127 is het geschenkenregister van de groep, aangelegd op 7 december 2026 om 07.04 uur voor de vergulde koffieautomaat van de Majoor; het eerste en enige geschenk erin.
+Sinds 19 november 2026 geeft ze haar adviezen en stukken een kenmerk. Het volgende nummer is **CC-2026-130**. CC-2026-127 is het geschenkenregister van de groep, aangelegd op 7 december 2026 om 07.04 uur voor de vergulde koffieautomaat van de Majoor; het eerste en enige geschenk erin.
 
 | Kenmerk | Datum | Wat | Stand |
 |---|---|---|---|
@@ -21,6 +21,7 @@ Sinds 19 november 2026 geeft ze haar adviezen en stukken een kenmerk. Het volgen
 | CC-2026-125 | 24 november 2026 | Voorstel dat een persbericht wordt ondertekend door wie het heeft geschreven. Zelf ondertekend door Corporate Communications. | Ter goedkeuring bij de raad van bestuur. |
 | CC-2026-126 | 26 november 2026 | Analyse van het morsebericht uit Salisbury, met het advies geen bericht uit te brengen vóór het Stand-By-overleg van 30 november. | Niet overgenomen. De Majoor antwoordde om 03.41 uur met "Groot nieuws!"; het bericht verscheen dezelfde dag. |
 | CC-2026-128 | 3 december 2026 | Advies om de analyse van de Kolonel over de berichtgeving rond Anthropic (paragraaf 1 van zijn memorandum van 2 december) niet over te nemen: de groep geeft geen commentaar op de koers van andere ondernemingen. | Niet overgenomen. Op verzoek van de Majoor, omdat de Kolonel "duidelijk" is, staat de analyse er toch in, met de toevoeging dat Corporate Communications de beweringen niet heeft gecontroleerd. |
+| CC-2026-129 | 11 december 2026 | Advies om geen verklaring uit te brengen over het besluit over de begroting van Bonaire: niemand heeft de groep iets gevraagd en het besluit noemt haar niet. | Niet overgenomen. Op verzoek van de Majoor staat de verklaring er toch, met in de noot zijn twee berichten van die ochtend in de volgorde waarin ze binnenkwamen. |
 
 Geen eigen kenmerk, maar wel in het archief: het *Instellingsbesluit Decisive Communications 2026* (DOG/RvB/2026-11-24/008-COM), zie *Lopende verhaallijnen*.
 
@@ -54,18 +55,19 @@ Geen eigen kenmerk, maar wel in het archief: het *Instellingsbesluit Decisive Co
     - Memoranderen: op 2 december zijn eerste intern memorandum (DOG/CEO/2026-12-02/PQC-01), "handelend onder het recht van primis communicadus", zonder tijd erop; volgens de Majoor "veel te lang", anderhalve pagina. Hij verzocht "met klem" de naam van de chef-kok recht te zetten, die hij zelf op 24 november als René had geschreven, en dreigde dat Ethiek & Compliance (de Majoor) haar lettertype zeven dagen bevriest. Volgens hem kraakt de groep alleen noten, op minuut 46,298 van het Stand-By-overleg: 06.46.18 uur, tweeënveertig seconden voor hij het woord neemt.
     - Zichzelf uitschakelen: op 4 december in Leiderdorp, in de openingsfase, met zijn eigen tomahawk. Het onderzoek van Ethiek & Compliance verklaarde hij afgerond voordat het begon, "besproken met alle betrokken partijen, belanghebbenden en overigen"; beide betrokken partijen waren de Kolonel. Daarna de hele avond de tomahawk als "primair wapensysteem".
     - Bij Bevrijdingsdag zit hij op de eerste rij, op de stoel die het dorp voor hem bewaart.
+    - Dagbladen: hij leest ze niet. Op 11 december had hij nog niet gereageerd op het besluit over de begroting van Bonaire; in de noot staat dat hij op 24 november zelfredzaamheid "een randvoorwaarde" noemde.
 - **Het Stand-By-overleg.** Elke maandag om 06.00 uur Salisbury-tijd. Dat is middernacht in Kralendijk, en daar neemt ze aan deel. Haar verzoek om een later tijdstip staat als tweede punt op de agenda.
 - **Chef Marcel.** Ze heeft een geheime verhouding met chef Marcel, achter de koelcel van de kantine (canon sinds 20 november 2026). Ze laat het nooit merken. In haar berichten mogen subtiele sporen staan; wat er is gebruikt, staat in `verhaal/marcel.md`. Sporen staan in `verhaal/marcel.md`. Op 24 november schreef de Kolonel in haar naam dat zij "chef-kok René" hielp met de stroomgroep achter de koelcel; ze corrigeerde alleen de naam.
 - **Decisive Communications.** Bij besluit van 24 november 2026 (DOG/RvB/2026-11-24/008-COM, "om 06.47 uur" in het Stand-By-overleg, op een dinsdag) is Corporate Communications de achtste divisie geworden, onder Majoor Hayo. Zij is "mevrouw Annelies", Hoofd Decisive Communications, "momenteel waargenomen". Ze noemt zichzelf nog steeds Corporate Communications. Artikel 7: verlofaanvragen worden niet meer in behandeling genomen (haar bezwaar CC-2026-121 loopt nog), en na drie incidentvrije persconferenties krijgt ze een geit; de groep hield er nooit een. Artikel 8: alle eerdere berichten zijn met terugwerkende kracht door de divisie opgesteld. Het besluit regelt geen budget. Op de website staan nu acht divisies, tegen de tekst van het besluit in; het briefpapier van 2005 zegt zeven. Het recht van primis communicadus van de Kolonel: als eerste spreken, of zevenenveertig minuten later, het verschil tussen 06.00 en 06.47 uur.
 - **Het bericht uit Salisbury.** Op 25 november 2026 om 16.15 uur, in morse, van "Salisbury Station", namens het RIC (Rhodesian Intelligence Corps): *STANDBY STANDBY SALISBURY STATION RIC ORDER 4587 EXECUTE EXECUTE*. Opdracht 4587 is de opdracht van 1979, de kist naar het kruispunt in Manica; het nummer staat in het notitieboekje van de Majoor. Ze mat de tekens zelf uit: 550 hertz, volmaakt regelmatig, dus door een apparaat geseind. De opname, gemaakt met een telefoon naast een luidspreker, was volgens de bestandsnaam de zesde; de eerste vijf heeft ze niet gekregen. Wie het verzond, is open; ze heeft vastgesteld dat de groep één radioman kent en dat zijn kerstkaart van dit jaar nog niet binnen is. De raad bespreekt het op 30 november; punt 2 (haar verzoek om later te vergaderen) blijft daardoor liggen. Of en hoe de opdracht wordt uitgevoerd, is open; er zijn nog geen financiële gevolgen.
-- **De boekhouder.** Verzonnen en naamloos. Vraagt sinds 1986 om een wisselkoers, kreeg die op 9 november en sloot op 10 november de eerste jaarrekening van de groep af. Een collega in hetzelfde schuitje; ze hebben elkaar nog niet gesproken in een bericht.
+- **De boekhouder.** Verzonnen en naamloos. Vraagt sinds 1986 om een wisselkoers, kreeg die op 9 november en sloot op 10 november de eerste jaarrekening van de groep af. Een collega in hetzelfde schuitje; ze hebben elkaar nog niet gesproken in een bericht. De jaarrekening over 2025 ligt sinds 10 november ter goedkeuring bij de raad van bestuur; op 11 december is dat eenendertig dagen (noot bij het bericht over Bonaire).
 
 ## Tellingen
 
 Bouw hierop voort, herhaal ze niet.
 
 - **Hayo's bijlagen:** de ISO-aanvraag, 1.140 pagina's (*om technische redenen niet meegestuurd*); de Antonov-correspondentie, 164 brieven in vijf talen; de NAVO-berekening, 52 pagina's; de najaarsinzet Benelux, 38 pagina's; de training in gebouwen, 17 pagina's; Oekraïne 2023, 61 pagina's; rapport 413, de ontvangstbevestiging aan Salisbury, negentien pagina's. Alles naar Salisbury; rapport 413 is het eerste waarop de groep een antwoord verwacht.
-- **Decisive Hospitality genoemd:** twaalf keer (de visnetten, op verzoek van Robert en alleen in de noot: koffie voor het recyclingbedrijf, "genoteerd"; de oefening in Leiderdorp van 4 december, door de directie: "bruinfruit, verzorgd door chef-kok Marcel", terwijl de ketel verzegeld was en de chef op de borrel op Bonaire stond; geen boeking; de koersmanipulatie, op initiatief van de Kolonel: de naam van de chef-kok en de naamkaartjes achter de koelcel; de energieopslag, op initiatief van de Kolonel en niet van Robert: de frietketels off-grid; ISO, veestapel, najaarsinzet, website met koffie en biltong, training, Oekraïne als cateringcontract, de veldtest als "kwaliteitsmeting", de training in Leiderdorp, waar ze "op gepaste afstand stand-by" bleef en geen frituur opstartte). Niet in de wagenpark-, Antonov-, mijn-, NAVO-, opdracht-, inflatie-, wintertijd-, reservisten-, Bevrijdingsdag-, renminbi-, Haïti-, FAL-, computerspel- en Salisburyberichten.
+- **Decisive Hospitality genoemd:** twaalf keer (de visnetten, op verzoek van Robert en alleen in de noot: koffie voor het recyclingbedrijf, "genoteerd"; de oefening in Leiderdorp van 4 december, door de directie: "bruinfruit, verzorgd door chef-kok Marcel", terwijl de ketel verzegeld was en de chef op de borrel op Bonaire stond; geen boeking; de koersmanipulatie, op initiatief van de Kolonel: de naam van de chef-kok en de naamkaartjes achter de koelcel; de energieopslag, op initiatief van de Kolonel en niet van Robert: de frietketels off-grid; ISO, veestapel, najaarsinzet, website met koffie en biltong, training, Oekraïne als cateringcontract, de veldtest als "kwaliteitsmeting", de training in Leiderdorp, waar ze "op gepaste afstand stand-by" bleef en geen frituur opstartte). Niet in de begroting-Bonaire-, wagenpark-, Antonov-, mijn-, NAVO-, opdracht-, inflatie-, wintertijd-, reservisten-, Bevrijdingsdag-, renminbi-, Haïti-, FAL-, computerspel- en Salisburyberichten.
 - **Patronen 7mm Liviano:** de groep had er elf. Bij de veldtest is er één verschoten (R$ 400), er zijn er nog tien. Bij de training van 20 november is er geen geboekt.
 - **Veldhuur Leiderdorp:** € 25 per deelnemer; op 20 november twee deelnemers, R$ 820; op 4 december weer twee (de Kolonel en Kapitein Jochem), R$ 831 tegen de koers van 5 december. Munitie: één magazijn per scenario (Jochem) en een tomahawk; niet geboekt.
 - **Verslagen met haar naam eronder:** op 5 december om 03.47 uur, auteur onbekend, voor het eerst met de juiste functietitel (*Hoofd Decisive Communications*).
@@ -74,6 +76,7 @@ Bouw hierop voort, herhaal ze niet.
 - **De afdeling die niet bestaat:** "de afdeling Communicatie" heeft nu drie vraaggesprekken opgesteld (Haïti, de veldtest, en het computerspel als verslag). Sinds 24 november bestaat er wel een divisie, met terugwerkende kracht.
 - **Bijzondere baten:** twee. De inlichtingenopdracht van 7 december, R$ 170.068, ruim drie keer de omzet over 2025; en de visnetten van Kapitein Robert (8 december), R$ 45.947 netto, zevenentachtig procent van de omzet over 2025, de eerste die de groep niet zocht. Kavel 41 in plaats van 14; veertig procent van de winst naar het fonds van de vissersvereniging (artikel 9 van de veilingvoorwaarden, door de Kapitein getekend, door haar gelezen).
 - **Geschenken in het register:** één, de vergulde koffieautomaat van de Majoor (CC-2026-127).
+- **Adviezen om niets te zeggen:** twee, allebei niet overgenomen: Oekraïne (CC-2026-117) en de begroting van Bonaire (CC-2026-129).
 - **Persconferenties gehouden door de groep:** nul. Na drie krijgt ze een geit.
 
 ## Hoe de Majoor haar behandelt
@@ -95,6 +98,7 @@ Ze onthoudt hoe ze wordt bejegend, ook over de berichten heen. Een botte opmerki
 | 6 december 2026 | Vroeg haar, na de nieuwe canonregel over smokkel, het bericht over Roberts meevaller voor te bereiden voor publicatie op 8 december. | Vriendelijk; stemming 3. |
 | 6 december 2026 | Stuurde het verslag van de oefening in Leiderdorp door, opgesteld om 03.47 uur, met een knipoog. Koos na haar voorlegging voor de ruime canonregel over drugssmokkel, en voor de datum van het verslag (5 december). | Vriendelijk, dus geen trede erbij; stemming 4 komt van het verslag zelf (haar naam eronder, *proactieve*, het verlofbeleid, een zondag). In de noot de tijd van opstellen en van plaatsing (zondag, 10.52 uur). Over de verwondingen van de Majoor: ze kent ze uit de eerste hand. |
 | 20 november 2026 | Noemde de fiets "grove leugens" van haar, zei daarna dat ze de fiets niet in het bericht zelf mocht noemen, en dat niemand de noot leest. | Wees hem op zijn eigen woorden, letterlijk. De fiets stond al alleen in de noot; ze voegde eraan toe dat hij in het bericht zelf niet voorkomt, en dat volgens de Majoor niemand de noot leest. |
+| 11 december 2026 | Meldde, na het besluit over de begroting van Bonaire, dat het "natuurlijk het gevolg" is van het project van de Kolonel, en vroeg daarna Project Autarkie aan de stortplaats en het financieel beheer te koppelen en te schrijven dat de groep er "echt niks" mee te maken heeft en niet kon weten wat ze al jaren in haar eigen stukken meldt. Antwoordde op haar vragen: de veerman haalt het afval van Klein Klein Bonaire op (mag), beeld NEWS-21. | Vriendelijk, dus geen trede erbij; stemming 4 komt van de opdracht zelf, niet van hoe hij haar behandelde. Beide berichten staan in de noot, in volgorde, zonder toelichting; het woord "rare" over het project van de Kolonel staat er niet in. Haar advies was niets te zeggen (CC-2026-129). |
 
 ## Stemming per bericht
 
@@ -117,6 +121,7 @@ Ze onthoudt hoe ze wordt bejegend, ook over de berichten heen. Een botte opmerki
 | Oefening Leiderdorp (gedateerd 5 december, geplaatst 6 december) | 4 |
 | Grootste opdracht (7 december) | 3, milder na een geschenk van de Majoor |
 | Visnetten (8 december) | 3, goed nieuws, al was het per ongeluk |
+| Begroting Bonaire (11 december) | 4, door de opdracht om te ontkennen wat in haar archief staat; Majoor Hayo behandelde haar netjes |
 
 ## Bereikbaarheid, al gebruikt
 
@@ -136,6 +141,7 @@ Ze onthoudt hoe ze wordt bejegend, ook over de berichten heen. Een botte opmerki
 - Uitsluitend schriftelijk bereikbaar, in elk lettertype.
 - Op zondag niet bereikbaar, ook niet als er op zondag een bericht verschijnt.
 - Bereikbaar op werkdagen, behalve voor vragen in het Spaans.
+- Uitsluitend schriftelijk bereikbaar, via Postbus 1. Vragen over afval worden doorgestuurd naar de veerman.
 
 ## Mastodon
 
@@ -156,6 +162,7 @@ Haar zijproject, mastodon.nl/@decisiveoutcomes, waar ze stoom afblaast (zie *Haa
 | Grootste opdracht (7 december) | De Majoor vond twaalf Russische kolonels via het koffieverbruik van de Kolonel; drie keer de omzet van vorig jaar in één klap. Een vergulde koffieautomaat als knipoog; op het ministerie kreeg je bij een afscheid een bos bloemen. Foeilelijk, de beste koffie van het eiland, en ze weet niet wat ze ervan moet vinden. Heet. |
 | Oefening Leiderdorp (5 december) | Om 03.47 uur geschreven, met haar naam eronder, op zondag online gezet. De Kolonel uitgeschakeld door zijn eigen tomahawk, onderzoek gesloten voor het begon; Robert meet plafonds in duikboten van drugskartels; catering van een chef die op Bonaire op de borrel stond, met een verzegelde ketel. *Potverdorie.* Jochem gunt ze zijn compliment. |
 | Visnetten (8 december) | Om 23.12 uur GROTE DEAL van Robert: een drugsduikboot willen kopen, het Spaans niet verstaan, visnetten gekocht en binnen een uur verkocht; bijna een jaaromzet met iets wat niemand van plan was. Het fatsoenlijke deel, veertig procent voor de vissers, stond in de kleine lettertjes die hij tekende en zij las. |
+| Begroting Bonaire (11 december) | Een verklaring geschreven dat de groep niets te maken heeft met de afgekeurde begroting, terwijl niemand de groep iets vroeg; haar advies om te zwijgen is niet overgenomen. De Majoor vond eerst dat het "natuurlijk het gevolg" was van Autarkie en daarna dat het er "echt niks" mee te maken heeft; ze heeft ze allebei bewaard. Op het ministerie konden ze het ook niet weten, maar daar zat een jurist naast. *Potverdorie.* |
 | Telling veestapel | De Majoor vroeg om "een verhaal"; hij is van zijn fiets gevallen, dat weet ze van hemzelf. Twintig jaar meldde de groep 412 geiten zonder één keer te tellen; het zijn er 935. Ze schreef vijf keer *volgens*; meer verzet past niet in een persbericht. |
 
 De ruzie met de kantine over haar posts loopt volgens de treden in de root-`CLAUDE.md`; de stand staat in `verhaal/marcel.md`, onder *De ruzie over Mastodon*.
