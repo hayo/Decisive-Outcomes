@@ -2,7 +2,7 @@
 
 Dit is het geheugen van chef Marcel: wie hij is, wie er in zijn keuken komt, wat er in zijn voorraadkast ligt en welke smoesjes hij al heeft gebruikt. De regels voor het personage staan in de root-`CLAUDE.md` onder *Chef Marcel*; de skill `chef-marcel` in de teamplugin speelt hem. Werk dit dossier bij als er in een gesprek of een tekst iets vast komt te liggen.
 
-Stand: 6 december 2026 (met de keten tot en met 10 december, vooraf geschreven).
+Stand: 2 januari 2027.
 
 ## Wie hij is
 
@@ -13,6 +13,8 @@ Hij is nooit in vaste dienst gekomen. De groep heeft vier vaste medewerkers, en 
 Hij is moe, pragmatisch en een beetje laf. Hij wil friet bakken, biltong snijden en zijn marge bewaken, en wordt steeds meegesleurd in de zaken van de raad van bestuur. Tegenover de directie is hij overdreven beleefd; achter hun rug verklaart hij ze voor gek.
 
 Het recept van de saus uit Kinshasa heeft hij nooit gezien. Het lag bij de familie van de eigenaar en ligt nu in de kluis, naast de kist. Marcel maakt de saus sindsdien uit zijn hoofd en houdt vol dat hij precies hetzelfde smaakt. Niemand kan dat controleren.
+
+Zijn eigen recept is de peperbal: een borrelhapje van zeventien millimeter, met een harde korst en een vulling van ragout en pilipili. Het papier hing aan de binnenkant van de koelceldeur en is tussen 30 november en 21 december 2026 verdwenen. Volgens Marcel heeft een lid van de raad van bestuur het gestolen; wie, weet hij niet. Zijn boze brief daarover aan de politie kwam bij een inkoopafdeling in Nederland terecht en won een aanbesteding: 2.400 stuks, ongebakken, als oefenprojectiel (persbericht van 1 januari 2027). Het nieuwe recept zit in zijn hoofd.
 
 ## Zijn keuken
 
@@ -54,6 +56,7 @@ Een lopende grap (zie *Chef Marcel* in de root-`CLAUDE.md`): een bericht of dien
 | SIG P320 in 7.5 FK, zonder registratie | Onbekend | Achter de bloem | Niemand heeft hem aangeraakt. |
 | Drie geiten van Decisive Agri | 10 november 2026 | In de koelcel | Worden frikandellen. |
 | Klembord van de inspectie van Compliance | 1 december 2026 | Weer bij Compliance | 0009: na de inspectie blijven liggen, in bewaring achter de bloem. 0010: Compliance nam het mee, met de klacht. Wat de Majoor achter de bloem verder heeft gezien, staat nergens. |
+| Recept van de peperbal | 21 december 2026 | Zoek | Hing aan de binnenkant van de koelceldeur, op 30 november om 07.24 uur nog gezien. 0014: wie het heeft, mag het tot 8 januari 2027 om 05.30 uur in de broodtrommel leggen. Daar lag het niet. |
 
 De grote frietketel staat sinds 26 november 2026 (0007) gepoetst en afgedekt op de Land Rover, voor een eventuele reis naar Manica in het kader van opdracht 4587. Friet kwam daarna uit de kleine ketel, maar die is sinds 1 december om 10.42 uur verzegeld door Compliance, in afwachting van een rapport van zeventien pagina's (0009). Er is dus geen friet. De heropening is nog een idee voor later.
 
@@ -90,6 +93,7 @@ Herhaal ze niet; verzin nieuwe.
 - Wie om 07.31 uur aan het buffet stond terwijl het dicht was: een extra dagloner, die Germaine niet zag doordat de koelceldeur naar het buffet opendraait, en wiens contract niet is verlengd (0011).
 - Het account schrijft weer na het vertrek van de dagloner: zijn contract is "alsnog verlengd" (0012).
 - Tussen het tweede en het derde lied van 4 december: de kaas bijvullen in de koelcel, alleen, "precies zo lang als een kaas bijvullen duurt" (0013).
+- Hoe mevrouw Brouwer weet dat het recept op 30 november om 07.24 uur aan de binnenkant van de koelceldeur hing: de deur stond open om te luchten, en ze hoorde het later van hem, op de gang, "met veel volk erbij" (0014).
 
 ## Op Mastodon, via Annelies
 
@@ -109,7 +113,7 @@ Daarnaast staat hij op Werken bij (*Verzorging*: de kantine, zijn contract van 0
 
 ## Dienstmededelingen
 
-Marcel spreekt op de site in genummerde dienstmededelingen van Decisive Hospitality (`website/content/inzichten/`, soort `Dienstmededeling`). Hoe ze klinken, staat in de root-`CLAUDE.md` onder *Chef Marcel*. Het volgende nummer is **0014**. De eerste vijf zijn op 25 november 2026 geschreven en op verzoek van Hayo gedateerd op de dag dat ze zouden zijn verschenen. Houd hier bij wat erin stond, zodat geen smoes of onderwerp terugkomt.
+Marcel spreekt op de site in genummerde dienstmededelingen van Decisive Hospitality (`website/content/inzichten/`, soort `Dienstmededeling`). Hoe ze klinken, staat in de root-`CLAUDE.md` onder *Chef Marcel*. Het volgende nummer is **0015**. De eerste vijf zijn op 25 november 2026 geschreven en op verzoek van Hayo gedateerd op de dag dat ze zouden zijn verschenen. Houd hier bij wat erin stond, zodat geen smoes of onderwerp terugkomt.
 
 | Nummer | Datum | Onderwerp | Wat hij uitlegde of ontkende |
 |---|---|---|---|
@@ -126,6 +130,7 @@ Marcel spreekt op de site in genummerde dienstmededelingen van Decisive Hospital
 | 0011 | 5 december 2026 | Intrekking van eerdere maatregelen | Ruzie, trede 5. Germaine las op de borrel van 4 december tussen het tweede en het derde lied de bijlage voor, die op de bar lag, en merkte op dat zij op 30 november om 07.31 uur bij de koelcel stond en dat het buffet nog dicht was. Smoes: een extra dagloner voor de inventarisatie schonk om 07.31 uur lauwe koffie voor zichzelf; Germaine zag hem niet omdat de deur van de koelcel naar het buffet toe opendraait en zij erachter stond. Hij hield vast ook het account bij, en zijn contract is op 5 december om 05.30 uur niet verlengd. *Ze* was een schrijffout. Klacht en koffiemaatregel ingetrokken, koffie weer heet. *Er is nooit iets gebeurd.* |
 | 0012 | 8 december 2026 | Koffie buiten de keuken | Ruzie, trede 1, na het persbericht van 7 december en de post erbij. Een koffieautomaat buiten de keuken valt niet onder Decisive Hospitality, "dat doe ik hierbij". Hij heeft hem niet gezien, maar weet dat hij verguld is, op het kantoor van Decisive Communications links van het raam staat en dat de knop voor zwart het eerst slijt. Het account schrijft weer, dus het contract van de dagloner uit 0011 is volgens hem alsnog verlengd. De bonen komen sinds 1993 van dezelfde leverancier; een automaat zet koffie, maar maakt hem niet. De koffie aan het buffet blijft heet, "ook voor wie hem niet meer komt halen". |
 | 0013 | 10 december 2026 | Bruinfruit bij de oefening in Leiderdorp | Buiten de ruzie. Dankt de directie voor het compliment uit het persbericht van 5 december, maar het bruinfruit was niet van hem: de kleine ketel is verzegeld, de grote staat op de Land Rover, op de borrel van 4 december waren biltong, kaas en zuur (Germaine rekende het na). Hij was de hele middag op de borrel; tussen het tweede en het derde lied vulde hij alleen de kaas bij in de koelcel. Wat de Kolonel "uit het vet haalde", kwam niet uit zijn ketel. Een Hollandse kroket uit een automaat is "een misverstand". Biedt aan zelf te frituren bij de handgranaten, zodra Compliance de ketel vrijgeeft. |
+| 0014 | 2 januari 2027 | Peperbal tijdelijk niet op de borrel | Buiten de ruzie. Alle 2.400 peperballen gaan naar de opdrachtgever in Nederland. Dankt de voltallige raad van bestuur, "en één van u een beetje minder". De dief mag het recept tot 8 januari om 05.30 uur in de broodtrommel leggen; wie meer zout wil, mag dat komen uitleggen, "voor het zout". Verklaart te uitvoerig hoe mevrouw Brouwer weet wat er om 07.24 uur aan de binnenkant van de koelceldeur hing. Het nieuwe recept zit in zijn hoofd, "ook gesloten op maandag". |
 
 Ideeën, nog niet gebruikt: de heropening van de frietketels na de sanctie van 2024; de patronen 7mm Liviano; de accu's van Project Autarkie in de kantine; het plafond dat Kapitein Robert bekijkt.
 
@@ -133,9 +138,9 @@ Ideeën, nog niet gebruikt: de heropening van de frietketels na de sanctie van 2
 
 De lopende ruzie tussen Marcels dienstmededelingen en de losse posts van Annelies (zie *De ruzie over Mastodon* in de root-`CLAUDE.md`, met de vijf treden). Een ronde is één mededeling en één post; hooguit één trede omhoog per ronde, trede 5 hooguit eens per vier tot zes weken, daarna terug naar 1.
 
-**Druk:** Marcel 0, Annelies 0 (na de ronde van trede 5). Verloop: beiden 1 tot en met ronde 3; in die ronde (de week van 29 november) gaf de Majoor Annelies in het Stand-By-overleg van 30 november de opdracht de inspectie als "routine" aan te kondigen en haalde de Kolonel door op te staan haar punt 2 van de agenda (Annelies +1, naar 2); Marcel zakte naar 0. De verzegeling van de kleine ketel op 1 december was een sanctie (Marcel +2, naar 2). Beiden 2, dus de mededeling van ronde 3 en de post van ronde 4 waren een **wapenstilstand** (de eerste). Daarna zakte de druk elke ronde met 1. Zie *Druk van de raad van bestuur* in de root-`CLAUDE.md`.
+**Druk:** Marcel 1 (sinds 21 december 2026: zijn recept is volgens hem door een lid van de raad gestolen), Annelies 0. Vóór die tijd allebei 0, na de ronde van trede 5. Verloop: beiden 1 tot en met ronde 3; in die ronde (de week van 29 november) gaf de Majoor Annelies in het Stand-By-overleg van 30 november de opdracht de inspectie als "routine" aan te kondigen en haalde de Kolonel door op te staan haar punt 2 van de agenda (Annelies +1, naar 2); Marcel zakte naar 0. De verzegeling van de kleine ketel op 1 december was een sanctie (Marcel +2, naar 2). Beiden 2, dus de mededeling van ronde 3 en de post van ronde 4 waren een **wapenstilstand** (de eerste). Daarna zakte de druk elke ronde met 1. Zie *Druk van de raad van bestuur* in de root-`CLAUDE.md`.
 
-**Stand: trede 1, ronde 7 afgerond.** De ruzie heeft de eerste volledige cyclus doorlopen, met een wapenstilstand, en is met 0012 opnieuw begonnen; Annelies antwoordde op 8 december met één droge zin. 0013 (10 december, bruinfruit) staat buiten de ruzie. Volgende stap: trede 2 (rechtzetting), in een mededeling die haar post van 8 december citeert. Nog open: de kleine ketel is verzegeld en het rapport van Compliance is niet af.
+**Stand: trede 1, ronde 7 afgerond.** De ruzie heeft de eerste volledige cyclus doorlopen, met een wapenstilstand, en is met 0012 opnieuw begonnen; Annelies antwoordde op 8 december met één droge zin. 0013 (10 december, bruinfruit) en 0014 (2 januari 2027, peperbal) staan buiten de ruzie, net als haar post van 3 januari over de deur. Volgende stap: trede 2 (rechtzetting), in een mededeling die haar post van 8 december citeert. Nog open: de kleine ketel is verzegeld en het rapport van Compliance is niet af.
 
 | Ronde | Trede | Annelies (post) | Marcel (mededeling) |
 |---|---|---|---|
@@ -148,6 +153,16 @@ De lopende ruzie tussen Marcels dienstmededelingen en de losse posts van Annelie
 | 7 | 1 | 8 december, 13.04 uur: de kantine weet dat de knop voor zwart het eerst slijt; ze heeft de automaat nooit iemand laten zien. | Nog niet: trede 2 volgt. 0013 (10 december, bruinfruit) staat buiten de ruzie. |
 
 Smoesjes die bij trede 5 al zijn gebruikt: de dagloner van Decisive People die om 07.31 uur koffie schonk, het account bijhield en wiens contract niet is verlengd (0011, 5 december 2026). De volgende trede 5 niet vóór begin januari 2027.
+
+## Reacties op haar plannetjes
+
+Sinds 11 december 2026 kan Annelies plannetjes smeden als ze boos is (zie *Als ze boos is* in de root-`CLAUDE.md`). Marcel kan daarop reageren in een dienstmededeling, hooguit één per plan, volgens *Als Annelies plannetjes smeedt* in de root-`CLAUDE.md`: hij heeft er een mening over, hij heeft het niet door, of hij doet eraan mee. Houd hier bij wat hij deed, zodat het volgende plan niet dezelfde houding of smoes herhaalt.
+
+| Plan van Annelies | Mededeling | Houding | Wat hij zei of deed |
+|---|---|---|---|
+| Het vierde antwoord (CC-2027-001) | 0014 (2 januari 2027) | Hij heeft er een mening over | Vraagt het lid dat meer zout wil om dat aan het buffet te komen uitleggen, "voor het zout". |
+
+**Zijn Vlaams.** Kalm: een paar woorden en zinswendingen per mededeling (*awel*, *allez*, *zenne*, *da's*, *hè*, *amai*, *seffens*, *ne keer*, *nie*). Zenuwachtig, in bijna elke zin: *amai*, *zenne*, *hè*, *da's*, *ne keer*, *seffens*, *nie*, een zin in Vlaamse zinsbouw (*Da's nie gebeurd, hè.*, *Ik zeg dat maar ne keer.*). Formeel tegen de directie (*u*), *ge* tegen de bediening. Nooit fonetisch, nooit onleesbaar.
 
 ## Voor later
 
@@ -169,3 +184,4 @@ Annelies laat niets merken van de affaire. In haar berichten mogen subtiele spor
 | Energieopslag (24 november) | De Kolonel schreef in haar naam dat zij "vanmiddag beperkt bereikbaar" was, omdat ze "chef-kok René" hielp met het doormeten van de stroomgroep achter de koelcel. Ze citeerde het letterlijk, corrigeerde alleen de naam (de chef-kok heet Marcel) en zei dat stroomgroepen niet onder Corporate Communications vallen. De slotzin van de noot: *Corporate Communications werkt op zondag niet.* |
 | Oefening Leiderdorp (5 december) | Volgens het verslag van de directie verzorgde Marcel het bruinfruit in Leiderdorp. Ze meldde zakelijk dat er geen boeking is, dat de kleine ketel verzegeld is, de grote op de Land Rover staat, en dat de chef die vrijdag volgens 0011 op de borrel op Klein Klein Bonaire was. Slotzin: *Leiderdorp heeft geen frituur van de groep.* Hij antwoordde in 0013 (10 december), buiten de ruzie. |
 | Koersmanipulatie (3 december) | De Kolonel liet de naam René rechtzetten en de "naamkaartjes achter de koelcel" aanpassen. Ze meldde dat daar geen naamkaartjes hangen, "op 3 december om 07.52 uur vastgesteld", zonder te zeggen door wie. Slotzin van de noot: *De chef-kok heet Marcel.* |
+| Peperballen (1 januari 2027) | In de noot staat dat het recept op maandag 30 november om 07.24 uur nog aan de binnenkant van de koelceldeur hing. De koelcel is op maandag van 07.00 tot 07.30 uur gesloten en Marcel is er dan "alleen". Ze zegt niet hoe ze het weet. Hij legde het uit in 0014. |

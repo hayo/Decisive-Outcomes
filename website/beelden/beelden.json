@@ -615,6 +615,20 @@
         "referentie": "HOME-01",
         "instellingen": "aspectRatio 16:9, imageSize 2K"
       }
+    },
+    {
+      "id": "NEWS-22",
+      "type": "ai",
+      "alt": "Roestvrijstalen bakken vol kleine, bevroren peperballen in nette rijen in een donkere koelcel. Aan de openstaande deur hangt een lege klem.",
+      "gebruik": "newsroom/2027-01-01-peperballen.md",
+      "uitsnede": "mobiel: 4:5 rond het focuspunt (x 0,62)",
+      "bron": {
+        "model": "gemini-nano-banana-2.1",
+        "datum": "2027-01-01",
+        "prompt": "Cinematic corporate photography for a private security company annual report. Shot on 35mm film, subtle grain, slightly desaturated colors with warm golden highlights and deep near-black shadows, occasional muted crimson accent. Low, warm side light or single-source interior light, strong contrast, calm and serious mood. Generous negative space for text overlay. No text, no logos, no watermarks, no flags. Documentary-style photograph, same color grading as the rest of the series. Inside a small, tidy walk-in cold room of an island canteen. On plain wire shelving in the right half of the frame stand shallow stainless steel trays, filled with hundreds of small round breaded croquette balls, each the size of a marble, pale golden-brown breadcrumb crust, lightly dusted with frost, laid out in strict, neat rows. On the left the heavy insulated door stands ajar, and on its plain inner side hangs a single empty metal clip with nothing in it. One narrow shaft of warm light falls from the kitchen through the door opening across the trays, faint cold mist near the floor, the rest in deep shadow. Calm and orderly, no people. Everything is unbadged: no lettering, no readable text, no numbers, no brand names, no insignia, no flags. Main subject in the right half of the frame, the left half calmer and darker for text overlay. Aspect ratio 16:9. Match the color grading, light and grain of the reference image. Daarna bewerkt met hetzelfde model: Edit this photograph. Remove the clipboard and the sheet of paper from the cold room door completely. In their place, only one small empty metal bulldog clip hangs on the door, holding nothing, with a faint paler rectangle on the metal below it where a sheet of paper used to hang. Keep everything else exactly the same: composition, light, colors, grain, trays and shelving. No lettering, no people.",
+        "referentie": "HOME-01",
+        "instellingen": "aspectRatio 16:9, imageSize 2K"
+      }
     }
   ]
 }
